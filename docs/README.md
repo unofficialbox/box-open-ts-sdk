@@ -16,6 +16,7 @@ One resource manager per Box API tag, reached through the single
 | Manager | Operations |
 |---|---|
 | [AiManager](managers/ai.md) | 5 |
+| [AiSessionsManager](managers/ai_sessions.md) | 2 |
 | [AiStudioManager](managers/ai_studio.md) | 5 |
 | [AppItemAssociationsManager](managers/app_item_associations.md) | 2 |
 | [ArchivesManager](managers/archives.md) | 4 |

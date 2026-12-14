@@ -5,6 +5,7 @@ docs/README.md
 docs/auth.md
 docs/errors.md
 docs/managers/ai.md
+docs/managers/ai_sessions.md
 docs/managers/ai_studio.md
 docs/managers/app_item_associations.md
 docs/managers/archives.md
@@ -105,6 +106,7 @@ src/index.ts
 src/internal.ts
 src/jwt.ts
 src/managers/ai.ts
+src/managers/ai_sessions.ts
 src/managers/ai_studio.ts
 src/managers/app_item_associations.ts
 src/managers/archives.ts
@@ -196,6 +198,7 @@ src/managers/zip_downloads.ts
 src/models/index.ts
 src/models/schemas.ts
 src/models/schemas/ai.ts
+src/models/schemas/ai_sessions.ts
 src/models/schemas/ai_studio.ts
 src/models/schemas/app_item_associations.ts
 src/models/schemas/archives.ts

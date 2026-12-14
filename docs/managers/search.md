@@ -42,7 +42,7 @@ const result = await client.search.queryByMetadata({ /* … */ });
 | `include_recent_shared_links` | query | `boolean` | no |
 | `fields` | query | `Array<string>` | no |
 | `offset` | query | `number` | no |
-| `deleted_user_ids` | query | `Array<string>` | no |
+| `deleter_user_ids` | query | `Array<string>` | no |
 | `deleted_at_range` | query | `Array<string>` | no |
 
 **Returns:** `SearchResultsResponse`

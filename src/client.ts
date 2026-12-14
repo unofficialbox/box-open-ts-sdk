@@ -2,6 +2,7 @@
 
 import { Auth, Client as Session, ClientOptions } from './runtime.js';
 import { AiManager } from './managers/ai.js';
+import { AiSessionsManager } from './managers/ai_sessions.js';
 import { AiStudioManager } from './managers/ai_studio.js';
 import { AppItemAssociationsManager } from './managers/app_item_associations.js';
 import { ArchivesManager } from './managers/archives.js';
@@ -93,6 +94,7 @@ import { ZipDownloadsManager } from './managers/zip_downloads.js';
 /** The Box SDK client: one manager per API area over a shared session. */
 export class Client {
   readonly ai: AiManager;
+  readonly aiSessions: AiSessionsManager;
   readonly aiStudio: AiStudioManager;
   readonly appItemAssociations: AppItemAssociationsManager;
   readonly archives: ArchivesManager;
@@ -189,6 +191,7 @@ export class Client {
     const session = auth instanceof Session ? auth : new Session(auth, options);
     this.#session = session;
     this.ai = new AiManager(session);
+    this.aiSessions = new AiSessionsManager(session);
     this.aiStudio = new AiStudioManager(session);
     this.appItemAssociations = new AppItemAssociationsManager(session);
     this.archives = new ArchivesManager(session);

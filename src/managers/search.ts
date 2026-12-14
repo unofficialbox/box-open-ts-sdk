@@ -25,7 +25,7 @@ export interface SearchManagerGetOptions {
   include_recent_shared_links?: boolean;
   fields?: Array<string>;
   offset?: number;
-  deleted_user_ids?: Array<string>;
+  deleter_user_ids?: Array<string>;
   deleted_at_range?: Array<string>;
 }
 
@@ -107,8 +107,8 @@ export class SearchManager {
     if (options.offset !== undefined) {
       req = runtime.withQuery(req, "offset", String(options.offset));
     }
-    if (options.deleted_user_ids !== undefined) {
-      req = runtime.withQuery(req, "deleted_user_ids", options.deleted_user_ids.join(','));
+    if (options.deleter_user_ids !== undefined) {
+      req = runtime.withQuery(req, "deleter_user_ids", options.deleter_user_ids.join(','));
     }
     if (options.deleted_at_range !== undefined) {
       req = runtime.withQuery(req, "deleted_at_range", options.deleted_at_range.join(','));
